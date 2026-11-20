@@ -112,6 +112,16 @@ p{margin:0 0 1rem}
 .proj .chips li::before{display:none}
 @media (max-width:760px){.proj{grid-template-columns:1fr;gap:1.2rem}}
 
+.studio{background:radial-gradient(90% 70% at 100% 0%,rgba(124,108,255,.14),transparent 60%),var(--bg)}
+.studio-head{display:flex;justify-content:space-between;align-items:flex-end;gap:1.5rem;flex-wrap:wrap;margin-bottom:.6rem}
+.studio-head .tag{font:500 .85rem/1.3 var(--mono);color:var(--violet);margin:0 0 .6rem}
+.studio-head h2{margin-bottom:.8rem}.studio-head .lead{margin:0}
+.studio .sub{font:600 .9rem/1.2 var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin:2.6rem 0 1rem}
+.proj.nq{background:radial-gradient(120% 140% at 100% 0%,rgba(59,130,246,.2),transparent 55%),var(--bg2)}
+.proj.rf{background:radial-gradient(120% 140% at 0% 100%,rgba(239,108,58,.2),transparent 55%),var(--bg2)}
+.proj.hr{background:radial-gradient(120% 140% at 100% 100%,rgba(16,185,129,.18),transparent 55%),var(--bg2)}
+.status.live-badge{border-color:#10B981;color:#10B981}
+.proj .private{margin:1.6rem 0 0;font:500 .85rem/1.4 var(--mono);color:var(--muted)}
 .live{margin-top:1.6rem}
 
 .proj.lk{background:radial-gradient(120% 140% at 0% 0%,rgba(31,138,138,.22),transparent 55%),var(--bg2)}
@@ -186,6 +196,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
     <a href="#top" class="mark">Ravishan<span>.</span></a>
     <ul>
       <li><a href="#about">About</a></li>
+      <li><a href="#studio">Ravion Studio</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#websites">Websites</a></li>
       <li><a href="#stack">Stack</a></li>
@@ -233,6 +244,80 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
       <dt>Based in</dt><dd>Kuliyapitiya, Sri Lanka</dd>
       <dt>Goal</dt><dd>AI engineer, startup founder, SaaS entrepreneur</dd>
     </dl>
+  </div>
+</section>
+
+<section id="studio" class="studio">
+  <div class="wrap">
+    <div class="studio-head">
+      <div>
+        <p class="tag">Founder and lead developer</p>
+        <h2>Ravion Studio</h2>
+        <p class="lead">My software company. We build websites, booking and management systems, apps and AI agents for businesses of every size, starting in Sri Lanka. Our own products are built and run under Ravion Studio too.</p>
+      </div>
+      <a class="btn primary" href="https://ravionstudio.com" target="_blank" rel="noopener">Visit ravionstudio.com ↗</a>
+    </div>
+
+    <h3 class="sub">Products</h3>
+    <div class="projects">
+      <article class="proj nq">
+        <div>
+          <p class="tag">Booking and queue platform</p>
+          <h3>NopeQ <span class="status live-badge">Live</span></h3>
+          <p class="muted">An online booking platform for salons, tattoo studios, cake shops, clinics and other service businesses. Each business gets its own booking page and app, with plans that grow from a free start to multiple branches and an AI receptionist.</p>
+          <ul class="chips" aria-label="Tech stack"><li>Next.js</li><li>Supabase</li><li>Cloudflare Workers</li><li>PWA</li><li>Resend</li></ul>
+          <a class="btn primary live" href="https://nopeq.com" target="_blank" rel="noopener">Visit nopeq.com ↗</a>
+        </div>
+        <ul>
+          <li>Online booking by time slot, or by date for cake shops and similar businesses</li>
+          <li>Walk-in queue with QR join and a "now serving" TV screen</li>
+          <li>Staff logins, a daily work sheet and staff earnings</li>
+          <li>Multi-branch accounts and installable app with the business's own logo</li>
+          <li>Email reminders and push notifications</li>
+          <li>Free, Pro and Business plans</li>
+          <li>Used by real businesses</li>
+        </ul>
+      </article>
+      <article class="proj rf">
+        <div>
+          <p class="tag">Gym management SaaS</p>
+          <h3>RepFlint <span class="status">Pre-launch</span></h3>
+          <p class="muted">An all-in-one system any gym in the world can sign up for. Owners run members, payments and branches from one account, coaches manage training, and members get their own app with workout plans.</p>
+          <ul class="chips" aria-label="Tech stack"><li>Next.js</li><li>Supabase</li><li>Stripe</li><li>Cloudflare Workers</li><li>PWA</li></ul>
+          <a class="btn primary live" href="https://repflint.com" target="_blank" rel="noopener">Visit repflint.com ↗</a>
+        </div>
+        <ul>
+          <li>Multi-branch gyms on one account, members tied to their branch</li>
+          <li>Owner, coach and member roles</li>
+          <li>Member payments and membership tracking</li>
+          <li>Workout plans that adjust to each member's goal</li>
+          <li>Theme set automatically from the gym's logo</li>
+          <li>App language picked by the gym's country</li>
+          <li>Mini website for each gym on the Pro plan</li>
+        </ul>
+      </article>
+    </div>
+
+    <h3 class="sub">Client work</h3>
+    <div class="projects">
+      <article class="proj hr">
+        <div>
+          <p class="tag">Custom staff app for APJ Consultancy</p>
+          <h3>Staff Hub <span class="status">In development</span></h3>
+          <p class="muted">A staff attendance and leave app built for APJ Consultancy, a study and work abroad consultancy with branches in Kuliyapitiya and Matara. It replaces their monthly HR subscription with a simpler system they own outright, made only around what the business needs.</p>
+          <ul class="chips" aria-label="Tech stack"><li>Supabase</li><li>Cloudflare Workers</li><li>PWA</li><li>Geolocation</li></ul>
+          <p class="private">Private client app, demo available on request.</p>
+        </div>
+        <ul>
+          <li>Selfie and location check-in and check-out</li>
+          <li>Leave requests with a reason, approved by the owner</li>
+          <li>Live view of who is in or absent at each branch</li>
+          <li>Downloadable payslips</li>
+          <li>Shared appointments calendar for staff and the owner</li>
+          <li>Works on Android, iPhone and desktop, with a dark theme</li>
+        </ul>
+      </article>
+    </div>
   </div>
 </section>
 
